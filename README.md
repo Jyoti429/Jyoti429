@@ -73,29 +73,6 @@ module.exports = jyoti;
 <!-- Animated Divider -->
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<div align="center">
-
-## 🎯 GITHUB ANALYTICS
-
-<!-- GitHub Stats Cards with Glassmorphism Effect -->
-<p>
-  <a href="https://github.com/Jyoti429">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Jyoti429&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&icon_color=7928CA&text_color=FFFFFF&ring_color=00D4FF"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jyoti429&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&text_color=FFFFFF"/>
-  </a>
-</p>
-
-<!-- GitHub Streak Stats -->
-<a href="https://github.com/Jyoti429">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jyoti429&theme=radical&hide_border=true&background=0D1117&stroke=FF0080&ring=7928CA&fire=00D4FF&currStreakLabel=FF0080"/>
-</a>
-
-<!-- Activity Graph -->
-<a href="https://github.com/Jyoti429">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jyoti429&bg_color=0d1117&color=ff0080&line=7928ca&point=00d4ff&area=true&area_color=7928ca&hide_border=true"/>
-</a>
-
-</div>
 
 <!-- Snake Animation -->
 <div align="center">
@@ -198,8 +175,6 @@ Contributing to projects that make a difference in the community
 
 <br/>
 
-<!-- Spotify Now Playing -->
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31o3yjgkdjwcqwwqbycmltv4hsya&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=true&bar_color=ff0080&bar_color_cover=true" alt="Spotify Now Playing"/>
 
 </div>
 
