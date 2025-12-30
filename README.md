@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:ff0080,50:7928ca,100:00d4ff&height=300&section=header&text=JYOTI&fontSize=90&fontColor=fff&animation=twinkling&fontAlignY=35&desc=✨%20Creative%20Developer%20|%20Dreamer%20|%20Builder%20✨&descAlignY=55&descAlign=50&descSize=22&stroke=ffffff&strokeWidth=3" />
 
 <!-- Matrix-style Typing Animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FF0080&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=%F0%9F%94%A5+Welcome+to+my+Digital+Universe+%F0%9F%94%A5;%F0%9F%9A%80+Where+Ideas+Transform+Into+Reality;%E2%9C%A8+Let's+Build+Something+Amazing+Together!" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=FF0080&center=true&vCenter=true&repeat=true&width=700&height=50&lines=%F0%9F%94%A5+Welcome+to+my+Digital+Universe+%F0%9F%94%A5;%F0%9F%9A%80+Dream+Big%2C+Code+Bigger!;%E2%9C%A8+Let's+Build+Something+Amazing!" alt="Typing SVG" /></a>
 
 <br/>
 
