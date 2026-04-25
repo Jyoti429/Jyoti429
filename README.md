@@ -37,7 +37,7 @@
 // 💫 jyoti.config.js - Welcome to my world!
 
 const jyoti = {
-    pronouns: "She/Her" || "They/Them",
+    pronouns: "He/Him" || "They/Them",
     location: "India 🇮🇳",
     currentFocus: "Building amazing things ✨",
     
